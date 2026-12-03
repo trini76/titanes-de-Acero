@@ -1,0 +1,26 @@
+/* Compatibility entry point: preserve the existing root stylesheet and its breakpoints. */
+@import url("../responsive.css");
+
+/* Keep media contained on small screens and avoid overflow in narrow layouts. */
+.hero-image,
+.player-card img,
+.product-image img {
+  max-width: 100%;
+}
+
+video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

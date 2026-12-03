@@ -1,0 +1,17 @@
+/* Compatibility entry point: index.html loads styles from /css/. */
+@import url("../styles.css");
+
+/* Shared media defaults for locally hosted club photography and video. */
+.media-cover,
+.hero-image,
+.player-card img,
+.product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+video {
+  max-width: 100%;
+}
