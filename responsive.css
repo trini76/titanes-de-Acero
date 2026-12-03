@@ -1,0 +1,789 @@
+/* Base mobile: enhancements for larger screens are added at the breakpoints below. */
+.container {
+  width: min(var(--content-width), calc(100% - 40px));
+}
+
+html {
+  scroll-padding-top: 72px;
+}
+
+.site-header {
+  height: 72px;
+}
+
+.desktop-nav,
+.header-cta {
+  display: none;
+}
+
+.mobile-menu {
+  position: relative;
+  display: block;
+  margin-left: auto;
+}
+
+.mobile-menu summary {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  align-content: center;
+  justify-items: center;
+  gap: 5px;
+  border: 1px solid #53606a;
+  cursor: pointer;
+  list-style: none;
+}
+
+.mobile-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.mobile-menu summary span {
+  width: 17px;
+  height: 1px;
+  background: white;
+  transition: transform 180ms ease, opacity 180ms ease;
+}
+
+.mobile-menu[open] summary span:first-child {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.mobile-menu[open] summary span:nth-child(2) {
+  opacity: 0;
+}
+
+.mobile-menu[open] summary span:last-child {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+.main-nav {
+  position: absolute;
+  top: calc(100% + 15px);
+  right: -20px;
+  left: auto;
+  display: none;
+  width: min(320px, 100vw);
+  padding: 14px 22px 20px;
+  background: var(--color-primary);
+  box-shadow: 0 16px 30px rgb(5 10 14 / 30%);
+}
+
+.mobile-menu[open] .main-nav {
+  display: grid;
+}
+
+.main-nav a {
+  padding: 13px 0;
+  border-bottom: 1px solid rgb(255 255 255 / 12%);
+}
+
+.main-nav .nav-mobile-cta {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 0;
+  background: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.hero {
+  min-height: 610px;
+}
+
+.hero-image {
+  object-position: 58% center;
+}
+
+.hero-shade {
+  background: linear-gradient(90deg, rgb(9 17 24 / 90%) 0%, rgb(9 17 24 / 71%) 67%, rgb(9 17 24 / 34%) 100%), linear-gradient(0deg, rgb(9 17 24 / 55%) 0%, transparent 50%);
+}
+
+.hero-content {
+  padding-block: 82px 105px;
+}
+
+.hero-eyebrow {
+  font-size: 8px;
+}
+
+.hero h1 {
+  font-size: 51px;
+}
+
+.hero-description {
+  max-width: 390px;
+  font-size: 13px;
+}
+
+.hero-actions {
+  align-items: stretch;
+}
+
+.hero-actions .button {
+  min-height: 48px;
+  padding-inline: 14px;
+  font-size: 10px;
+}
+
+.hero-note {
+  margin-top: 48px;
+}
+
+.hero-scroll {
+  left: 20px;
+  font-size: 8px;
+}
+
+.hero-index {
+  right: 20px;
+}
+
+.match-section {
+  padding-block: 38px;
+}
+
+.match-layout {
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.match-label h2 {
+  font-size: 33px;
+}
+
+.match-label p {
+  max-width: 320px;
+}
+
+.match-card {
+  padding: 20px 17px 17px;
+}
+
+.match-status {
+  font-size: 7px;
+}
+
+.match-teams {
+  gap: 12px;
+  padding: 21px 0;
+}
+
+.match-team {
+  min-width: 0;
+  flex: 1 1 0;
+  gap: 9px;
+}
+
+.match-team strong {
+  font-size: 17px;
+}
+
+.team-crest {
+  width: 42px;
+  height: 42px;
+  font-size: 17px;
+}
+
+.match-details {
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 13px 20px;
+}
+
+.match-details > div {
+  flex: 1 1 120px;
+}
+
+.match-details .text-link {
+  flex-basis: 100%;
+  font-size: 10px;
+}
+
+.section-pad {
+  padding-block: 72px;
+}
+
+.section-heading {
+  display: block;
+  margin-bottom: 30px;
+}
+
+.section-heading h2,
+.club-heading h2,
+.partners-copy h2 {
+  font-size: 48px;
+}
+
+.section-intro {
+  max-width: 440px;
+  margin-top: 18px;
+  font-size: 12px;
+}
+
+.academy-content {
+  grid-template-columns: 1fr;
+  gap: 36px;
+}
+
+.category-row {
+  grid-template-columns: 33px minmax(0, 1fr) 20px;
+  gap: 11px;
+  padding-block: 18px;
+}
+
+.category-row h3 {
+  font-size: 21px;
+}
+
+.category-row p {
+  font-size: 11px;
+}
+
+.academy-footnote {
+  align-items: flex-start;
+  font-size: 10px;
+}
+
+.trial-panel {
+  padding: 24px 20px;
+}
+
+.roster-heading .roster-link {
+  margin-top: 20px;
+}
+
+.roster-grid {
+  grid-template-columns: 1fr;
+  gap: 13px;
+}
+
+.player-card {
+  min-height: 420px;
+}
+
+.roster-note {
+  min-height: 280px;
+  padding: 24px;
+}
+
+.proof-section {
+  padding-block: 62px;
+}
+
+.proof-layout {
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+.proof-intro h2 {
+  font-size: 43px;
+}
+
+.proof-facts article {
+  min-height: 112px;
+  padding-inline: 9px;
+}
+
+.proof-facts strong {
+  font-size: 18px;
+}
+
+.proof-facts span {
+  font-size: 8px;
+}
+
+.proof-quote p {
+  font-size: 20px;
+}
+
+.club-section {
+  padding-block: 65px;
+}
+
+.club-layout {
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+.club-statement {
+  font-size: 26px;
+}
+
+.club-facts {
+  gap: 9px;
+}
+
+.club-facts strong {
+  font-size: 24px;
+}
+
+.club-facts span {
+  font-size: 8px;
+}
+
+.product-grid {
+  grid-template-columns: 1fr;
+  gap: 27px;
+}
+
+.product-image {
+  aspect-ratio: 1.08;
+}
+
+.product-info h3 {
+  font-size: 19px;
+}
+
+.partners-layout {
+  grid-template-columns: 1fr;
+  gap: 38px;
+}
+
+.partners-copy > p:not(.section-kicker) {
+  font-size: 11px;
+}
+
+.partner-slot {
+  min-height: 118px;
+}
+
+.partner-slot span {
+  font-size: 18px;
+}
+
+.newsletter-section {
+  padding-block: 48px;
+}
+
+.newsletter-layout {
+  display: grid;
+  align-items: start;
+  gap: 27px;
+}
+
+.newsletter-layout h2 {
+  font-size: 38px;
+}
+
+.newsletter-form {
+  width: 100%;
+}
+
+.site-footer {
+  padding-top: 42px;
+}
+
+.footer-main {
+  grid-template-columns: 1fr 1fr;
+  gap: 34px 20px;
+  padding-bottom: 35px;
+}
+
+.footer-brand-column {
+  grid-column: 1 / -1;
+}
+
+.footer-bottom {
+  min-height: 58px;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+  padding-block: 10px;
+  font-size: 7px;
+}
+
+@media (min-width: 600px) {
+  .container {
+    width: min(var(--content-width), calc(100% - 56px));
+  }
+
+  .hero h1 {
+    font-size: 64px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .match-layout {
+    grid-template-columns: minmax(145px, 0.62fr) minmax(0, 1.8fr);
+    gap: 24px;
+  }
+
+  .match-teams {
+    gap: 18px;
+  }
+
+  .match-details {
+    flex-wrap: nowrap;
+  }
+
+  .match-details .text-link {
+    flex-basis: auto;
+    font-size: 9px;
+  }
+
+  .academy-content {
+    grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+    gap: 30px;
+  }
+
+  .roster-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .roster-note {
+    grid-column: 1 / -1;
+    min-height: 240px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+  }
+
+  .product-image {
+    aspect-ratio: 0.92;
+  }
+
+  .partners-layout {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 34px;
+  }
+
+  .partner-slot {
+    min-height: 135px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1.2fr 0.8fr 1fr;
+  }
+
+  .footer-brand-column {
+    grid-column: auto;
+  }
+
+  .footer-contact {
+    grid-column: 2 / -1;
+  }
+}
+
+@media (min-width: 900px) {
+  .container {
+    width: min(var(--content-width), calc(100% - 80px));
+  }
+
+  html {
+    scroll-padding-top: 90px;
+  }
+
+  .site-header {
+    height: 82px;
+  }
+
+  .mobile-menu {
+    display: none;
+  }
+
+  .desktop-nav {
+    display: flex;
+    gap: 24px;
+  }
+
+  .header-cta {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 670px;
+  }
+
+  .hero-content {
+    padding-block: 96px 112px;
+  }
+
+  .hero-eyebrow {
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: 76px;
+  }
+
+  .hero-description {
+    max-width: 480px;
+    font-size: 15px;
+  }
+
+  .hero-actions .button {
+    min-height: 52px;
+    padding-inline: 21px;
+    font-size: 12px;
+  }
+
+  .hero-note {
+    margin-top: 70px;
+  }
+
+  .hero-scroll {
+    left: max(40px, calc((100% - var(--content-width)) / 2));
+  }
+
+  .hero-index {
+    right: max(40px, calc((100% - var(--content-width)) / 2));
+  }
+
+  .match-section {
+    padding-block: 53px;
+  }
+
+  .match-layout {
+    grid-template-columns: minmax(180px, 0.72fr) minmax(0, 2fr);
+    gap: 55px;
+  }
+
+  .match-label h2 {
+    font-size: 39px;
+  }
+
+  .match-label p {
+    max-width: 220px;
+  }
+
+  .match-card {
+    padding: 25px 30px 21px;
+  }
+
+  .match-teams {
+    gap: 34px;
+    padding-block: 24px;
+  }
+
+  .match-team {
+    min-width: 170px;
+    flex: initial;
+    gap: 14px;
+  }
+
+  .match-team strong {
+    font-size: 22px;
+  }
+
+  .team-crest {
+    width: 54px;
+    height: 54px;
+    font-size: 20px;
+  }
+
+  .match-details {
+    min-height: 56px;
+    gap: 20px;
+    padding-top: 14px;
+  }
+
+  .match-details > div {
+    flex: initial;
+  }
+
+  .match-details .text-link {
+    flex-basis: auto;
+    font-size: 11px;
+  }
+
+  .section-pad {
+    padding-block: var(--space-section);
+  }
+
+  .section-heading {
+    display: flex;
+    align-items: end;
+    margin-bottom: 48px;
+  }
+
+  .section-heading h2,
+  .club-heading h2,
+  .partners-copy h2 {
+    font-size: 58px;
+  }
+
+  .section-intro {
+    max-width: 360px;
+    margin: 0 0 5px;
+    font-size: 13px;
+  }
+
+  .academy-content {
+    grid-template-columns: minmax(0, 1.35fr) minmax(320px, 0.8fr);
+    gap: 72px;
+  }
+
+  .category-row {
+    grid-template-columns: 42px 1fr 24px;
+    gap: 17px;
+    padding-block: 22px;
+  }
+
+  .category-row h3 {
+    font-size: 23px;
+  }
+
+  .category-row p {
+    font-size: 12px;
+  }
+
+  .academy-footnote {
+    font-size: 11px;
+  }
+
+  .trial-panel {
+    padding: 30px;
+  }
+
+  .roster-heading .roster-link {
+    margin-top: 0;
+  }
+
+  .roster-grid {
+    grid-template-columns: 1fr 1fr 0.78fr;
+  }
+
+  .roster-note {
+    grid-column: auto;
+    min-height: 0;
+    padding: 27px 24px;
+  }
+
+  .player-card {
+    min-height: 430px;
+  }
+
+  .club-section {
+    padding-block: 84px;
+  }
+
+  .proof-section {
+    padding-block: 76px;
+  }
+
+  .proof-layout {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 80px;
+  }
+
+  .proof-intro h2 {
+    font-size: 49px;
+  }
+
+  .proof-facts article {
+    min-height: 132px;
+    padding-inline: 14px;
+  }
+
+  .proof-facts strong {
+    font-size: 22px;
+  }
+
+  .proof-facts span {
+    font-size: 9px;
+  }
+
+  .proof-quote p {
+    font-size: 22px;
+  }
+
+  .club-layout {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 100px;
+  }
+
+  .club-statement {
+    font-size: 29px;
+  }
+
+  .club-facts strong {
+    font-size: 27px;
+  }
+
+  .club-facts span {
+    font-size: 9px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .product-image {
+    aspect-ratio: 0.92;
+  }
+
+  .product-info h3 {
+    font-size: 21px;
+  }
+
+  .partners-layout {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 90px;
+  }
+
+  .partners-copy > p:not(.section-kicker) {
+    font-size: 12px;
+  }
+
+  .partner-slot {
+    min-height: 153px;
+  }
+
+  .partner-slot span {
+    font-size: 21px;
+  }
+
+  .newsletter-section {
+    padding-block: 62px;
+  }
+
+  .newsletter-layout {
+    display: flex;
+    align-items: end;
+    gap: 50px;
+  }
+
+  .newsletter-layout h2 {
+    font-size: 43px;
+  }
+
+  .newsletter-form {
+    width: min(390px, 100%);
+  }
+
+  .site-footer {
+    padding-top: 54px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1.3fr 0.8fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 44px;
+  }
+
+  .footer-contact {
+    grid-column: auto;
+  }
+
+  .footer-bottom {
+    min-height: 48px;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    padding-block: 0;
+    font-size: 8px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .desktop-nav {
+    gap: 30px;
+  }
+}
